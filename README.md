@@ -4,6 +4,8 @@
 
 **AgentMemo** is a Model Context Protocol (MCP) server that gives AI agents persistent memory across sessions and human approval capabilities before sensitive actions.
 
+[![agentmemo-mcp MCP server](https://glama.ai/mcp/servers/andrewpetecoleman-cloud/agentmemo-mcp/badges/card.svg)](https://glama.ai/mcp/servers/andrewpetecoleman-cloud/agentmemo-mcp)
+
 ## Features
 
 - 🧠 **Persistent Memory** — Store and retrieve memories across conversations and sessions
