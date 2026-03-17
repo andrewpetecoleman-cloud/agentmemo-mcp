@@ -1,0 +1,36 @@
+{
+  "name": "agentmemo-mcp",
+  "version": "0.1.1",
+  "description": "AgentMemo MCP server — persistent memory and human approval for AI agents",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "agentmemo-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0",
+    "dotenv": "^16.4.5"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai",
+    "agent",
+    "memory",
+    "human-in-the-loop",
+    "tool",
+    "llm"
+  ],
+  "license": "MIT",
+  "homepage": "https://agentmemo.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andrewpetecoleman-cloud/agentmemo",
+    "directory": "mcp-server"
+  },
+  "author": "AgentMemo <hello@agentmemo.net> (https://agentmemo.net)"
+}
